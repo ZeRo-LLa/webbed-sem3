@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create F1 Car</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Create New F1 Car</h1>
+
+  <button class="back-btn" onclick="window.location.href='index.html'">← Back</button>
+
+  <form id="createForm">
+    <label>Team: <input type="text" id="team" required /></label><br><br>
+    <label>Model: <input type="text" id="model" required /></label><br><br>
+    <label>Horsepower: <input type="number" id="horsepower" min="500" max="2000" required /></label><br><br>
+    <label>Max Speed: <input type="number" id="maxSpeed" min="200" max="400" required /></label><br><br>
+    <button type="submit">Create</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

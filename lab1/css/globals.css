@@ -1,0 +1,36 @@
+body{
+    font-family: "Roboto";
+    color: black;
+}
+
+.container{
+    margin: 0 auto;
+    max-width: 1500px;
+    padding-top: 20px;
+} 
+
+a{
+    text-decoration: none;
+    color: gray;
+}
+
+li{
+    display: block;
+}
+
+@media screen and (max-width: 1024px) {
+    .container{
+        padding: 0 40px;
+    }
+    
+}
+ @media screen and (max-width: 768px) {
+    .body{
+        text-align: center;
+    }
+ }
+ @media screen and (max-width: 450px) {
+    :root{
+        font-size: 12px;
+    }
+ }

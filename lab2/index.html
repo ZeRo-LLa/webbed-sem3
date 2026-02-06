@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F1 Cars</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Formula 1 Cars</h1>
+
+  <div class="nav-buttons">
+    <button onclick="window.location.href='create.html'">Create New Car</button>
+  </div>
+
+  <div class="controls">
+    <button id="sortBtn">Sort by Max Speed</button>
+    <input type="text" id="searchInput" placeholder="Search by team..." />
+    <button id="countBtn">Count Total Horsepower</button>
+  </div>
+
+  <h3 id="result"></h3>
+
+  <div id="list"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

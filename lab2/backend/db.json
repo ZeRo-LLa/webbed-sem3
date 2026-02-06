@@ -1,0 +1,46 @@
+{
+  "cars": [
+    {
+      "team": "Red Bull Racing",
+      "model": "RB20",
+      "horsepower": 1050,
+      "maxSpeed": 360,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "team": "Mercedes AMG",
+      "model": "W15",
+      "horsepower": 1030,
+      "maxSpeed": 350
+    },
+    {
+      "id": 3,
+      "team": "Ferrari",
+      "model": "SF-24",
+      "horsepower": 1020,
+      "maxSpeed": 352
+    },
+    {
+      "team": "McLaren",
+      "model": "MCL38",
+      "horsepower": 1010,
+      "maxSpeed": 300,
+      "id": 4
+    },
+    {
+      "id": 5,
+      "team": "Aston Martin",
+      "model": "AMR24",
+      "horsepower": 1005,
+      "maxSpeed": 345
+    },
+    {
+      "team": "Veres-F1",
+      "model": "V-25",
+      "horsepower": 2000,
+      "maxSpeed": 330,
+      "id": 6
+    }
+  ]
+}
